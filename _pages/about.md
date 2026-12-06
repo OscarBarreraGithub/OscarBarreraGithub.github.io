@@ -51,13 +51,3 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 <div class="scroll-arrow">↓</div>
 
 <p class="big-text">Outside the lab, I play guitar and grew up on a mix of ’70s rock, ’90s grunge, and 2000s alt. The Interlude tab has a select list of bands I’ve seen live.</p>
-
-<div class="spacer"></div>
-
----
-
-<p class="big-text">If a stranger were to ask, “Why physics?” you might say something like: “Well, even if it doesn’t always have direct applications, it builds the tools that let us invent the things we once couldn’t even imagine, like GPS, which relies on general relativity.”</p>
-
-<p class="big-text">But the deeper value of physics is hard to put into words. It shows up in quiet moments, like staring at the ceiling at 3 am, wondering why anything exists at all. For those who’ve felt that weight, the urge to probe the laws of nature becomes less a curiosity and more a need to make sense of existence itself.</p>
-
-<p class="big-text">If questions about spacetime, consciousness, or the symmetries underlying reality don't move you - spiritually or intellectually - then maybe the question isn’t what the universe hides, but what within us has gone silent enough to no longer ask.</p>
